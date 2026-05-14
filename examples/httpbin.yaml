@@ -1,0 +1,15 @@
+openapi: 3.0.3
+info:
+  title: httpbin example
+  version: 0.1.0
+servers:
+  - url: https://httpbin.org
+paths:
+  /anything/{anything}:
+    get:
+      operationId: getAnything
+      summary: Return request data for any path.
+  /status/{code}:
+    get:
+      operationId: getStatus
+      summary: Return the requested status code.
